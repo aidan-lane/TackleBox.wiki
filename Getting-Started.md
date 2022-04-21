@@ -41,8 +41,20 @@ Now, you're ready to initialize the project! Make sure your current directory is
 
 ## Utilizing the front end and website
 
+Once your database is initialized and your image is running, you can start to use the front end application. More information on the features of **TackleBox** and how to use them can be found on the [How To Use](https://github.com/aidan-lane/TackleBox/wiki/How-To-Use) wiki page.
+
 ### Navigate to the website
+
+Just type ``` localhost:8080 ``` into your browser's address bar to get to the website and start using its features. It's that easy!
 
 ### Set up the chrome extension
 
+To get the chrome extension working, a few steps need to be taken
+
+1. Go to the extensions tab in Chrome (puzzle piece in the top right -> manage extensions)
+2. Turn on 'developer mode' in the top right
+3. Click on 'load unpacked' in the top left
+4. Navigate to the repository in your file explorer, and select the front end directory
+
+You should now see the extension. Make sure it's turned on and you can start using it!
 
