@@ -1,0 +1,1 @@
+Make sure you check out the [Getting Started](https://github.com/aidan-lane/TackleBox/wiki/Getting-Started) wiki page first, in order to build a local version of the project. Once you have it running, you're ready to dive into **TackleBox**'s features!
