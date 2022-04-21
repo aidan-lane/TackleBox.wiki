@@ -37,6 +37,8 @@ Once you've correctly filled out each field in the file, save the file to the ba
 
 ### Start the backend API and initialize the DB
 
+Now, you're ready to initialize the project! Make sure your current directory is the base directory of the local repo, and type ```docker compose up``` into the console. It will take a few moments for the PostgreSQL database server to initialize, but once it's running, you should be able to utilize the features of **TackleBox** fully. Ctrl-C will terminate the Docker image and kill the website server but your database should remain.
+
 ## Utilizing the front end and website
 
 ### Navigate to the website
