@@ -49,7 +49,7 @@ Just type ``` localhost:8080 ``` into your browser's address bar to get to the w
 
 ### Set up the chrome extension
 
-To get the chrome extension working, a few steps need to be taken
+To get the chrome extension working, a few steps need to be taken.
 
 1. Go to the extensions tab in Chrome (puzzle piece in the top right -> manage extensions)
 2. Turn on 'developer mode' in the top right
