@@ -14,6 +14,27 @@ Our project uses the PostgreSQL image on Docker for its database. You'll need to
 
 ### Create .env file
 
+In order for the database to initialize, you need to provide a couple of environment variables.
+
+In any text editor, copy and paste the following:
+
+```
+POSTGRES_PASSWORD=
+POSTGRES_USER=
+POSTGRES_DB=
+DATABASE_URL=
+API_KEY=
+```
+You'll need to fill each field with a value.
+
+The password field can be any password you'd like. For the user and db fields, we recommend using 'postgres' and 'db' respectively, but this is not necessary.
+
+The URL field contains the DB information in the postgres format. Here's a [link](https://www.postgresql.org/docs/current/libpq-connect.html#LIBPQ-CONNSTRING) to information on postgres connection strings if you're unfamiliar.
+
+The API_KEY field contains a unique key from [ipqualityscore's API](ipqualityscore.com/documentation/overview). You'll need to [create an account](https://www.ipqualityscore.com/create-account) to get a free API key to use for yourself.
+
+Once you've correctly filled out each field in the file, save the file to the base repository of the project and name it .env - **if you do not name it properly, the next steps will not work**.
+
 ### Start the backend API and initialize the DB
 
 ## Utilizing the front end and website
