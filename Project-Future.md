@@ -20,10 +20,10 @@ We'd like to see the packaged extension be available for end users to get their 
 
 FireFox and Safari are two major browsers we would like to support with **TackleBox.** Safari support requires a buy-in of $99, and compatibility was a lower priority item in our goals.
 
-## Easier Whitelisting
+### Easier Whitelisting
 
 It would be a relatively easy addition and much more user-friendly to allow users to just click a button to whitelist the current page instead of needing to enter the URL into the whitelist bar in the extension.
 
-## More sophisticated algorithm
+### More sophisticated algorithm
 
 We could enhance the filtering algorithm by more thoroughly scrubbing through the data in the site, getting rid of its reliance on IPQualityScore, and implementing AI / ML to better detect dangerous sites.
